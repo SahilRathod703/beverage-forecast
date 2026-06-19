@@ -1,0 +1,4 @@
+# Minimal deps to RUN the API + dashboard (forecasts are precomputed in artifacts/).
+# Use this for local runs and for deployment. To RETRAIN, use requirements.txt instead.
+fastapi>=0.110
+uvicorn[standard]>=0.29

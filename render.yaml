@@ -1,0 +1,15 @@
+# One-click deploy to Render (https://render.com) — free tier works.
+# The artifacts are committed to the repo, so the service boots fast without
+# retraining. To retrain on deploy, change buildCommand to run the pipeline.
+services:
+  - type: web
+    name: beverage-forecast
+    runtime: python
+    plan: free
+    buildCommand: "pip install -r requirements-serve.txt"
+    startCommand: "uvicorn app.main:app --host 0.0.0.0 --port $PORT"
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.9"
+      - key: TF_CPP_MIN_LOG_LEVEL
+        value: "3"
