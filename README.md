@@ -13,9 +13,9 @@ with an interactive dashboard.
 
 | Model | Mean validation sMAPE | States won (of 43) |
 |---|---|---|
-| **SARIMA** | **1.28%** | **24** |
-| XGBoost (global) | 2.27% | 3 |
-| LSTM (global) | 1.69% | 16 |
+| **SARIMA** | **1.28%** | **33** |
+| XGBoost (global) | 2.21% | 7 |
+| LSTM (global) | 3.50% | 3 |
 | Prophet | 3.95% | 0 |
 
 No single model wins everywhere — which is the whole point of selecting per state.
